@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# To-do App
+
+A React to-do application organized around add, search and view screens.
+
+## Local development
+
+```bash
+npm install
+npm start
+```
+
+`src/App.js` defines the `/`, `/search` and `/View` routes; screen components are in `src/components`.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
